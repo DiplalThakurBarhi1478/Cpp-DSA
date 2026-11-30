@@ -3,6 +3,9 @@
 using namespace std;
 
 bool isPalindrome(int num){
+
+    if(num < 0) return false;
+    
     int revNum = 0;
     int copyN = num;
 
