@@ -21,9 +21,7 @@ int diagonalSum(int mat[][3], int rows, int cols){
         for(int i = 0; i < rows; i++){
             sdSum += mat[i][cols - i - 1];
         }
-
         sum = pdSum + sdSum;
-
     }
     else{
         int pdSum = 0;
@@ -40,12 +38,8 @@ int diagonalSum(int mat[][3], int rows, int cols){
                 sdSum -= mat[i][i];
             }
         }
-
         sum = pdSum + sdSum;
-
     }
-
-
     return sum;
 }
 
