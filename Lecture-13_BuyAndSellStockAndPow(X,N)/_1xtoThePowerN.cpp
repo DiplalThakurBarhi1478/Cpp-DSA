@@ -14,8 +14,8 @@ double nPowerOfX(double x, int n){
 
     while(power > 0){       // checking if the power is 0 and looping until we get 0
         if(power %2 == 1){
-        result *= x;
-    }
+            result *= x;
+        }
 
     x *= x;                 // if bit is 0 then we make x as value
     power >>= 1;
